@@ -202,8 +202,81 @@
     frame = raf(draw);
   }
 
+
+  /* ---------- 5. Extra effects ---------- */
+  var GLYPHS = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789#$%&@/<>';
+
+  // Text "decrypt": letters resolve left to right. Real text is restored at the end;
+  // aria-label keeps the heading readable for assistive tech throughout.
+  function decrypt(el, delay) {
+    var original = el.textContent;
+    if (el.__dec || !original.trim()) return;
+    el.__dec = true;
+    el.setAttribute('aria-label', original.trim());
+    var len = original.length, start = null, dur = Math.min(900, 280 + len * 28);
+    setTimeout(function () {
+      function tick(t) {
+        if (start === null) start = t;
+        var k = Math.min(1, (t - start) / dur), reveal = Math.floor(k * len), out = '';
+        for (var i = 0; i < len; i++) {
+          var ch = original.charAt(i);
+          out += (i < reveal || !/[A-Za-z0-9]/.test(ch)) ? ch : GLYPHS.charAt(Math.floor(Math.random() * GLYPHS.length));
+        }
+        el.textContent = out;
+        if (k < 1) raf(tick); else el.textContent = original;
+      }
+      raf(tick);
+    }, delay || 0);
+  }
+
+  function initDecrypt() {
+    if (reduce || !('IntersectionObserver' in window)) return;
+    var targets = document.querySelectorAll('.hero-title, .section-heading, .contact-heading, .term-page-head h1');
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) { io.unobserve(en.target); decrypt(en.target, en.target.classList.contains('hero-title') ? 250 : 120); }
+      });
+    }, { threshold: 0.6 });
+    targets.forEach(function (t) { io.observe(t); });
+  }
+
+  // Heading underline sweeps in once the heading is revealed
+  function initHeadingLines() {
+    if (!('IntersectionObserver' in window)) return;
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('line-in'); io.unobserve(en.target); } });
+    }, { threshold: 0.6 });
+    document.querySelectorAll('.section-heading').forEach(function (h) { h.classList.add('has-line'); io.observe(h); });
+  }
+
+  // Magnetic buttons + click ripple + grid parallax (fine pointers, motion allowed)
+  function initInteractive() {
+    if (reduce || !fine) return;
+    document.querySelectorAll('.btn, .term-open, .nav-terminal').forEach(function (b) {
+      b.addEventListener('pointermove', function (e) {
+        var r = b.getBoundingClientRect();
+        b.style.setProperty('--mx', ((e.clientX - r.left - r.width / 2) * 0.16).toFixed(1) + 'px');
+        b.style.setProperty('--my', ((e.clientY - r.top - r.height / 2) * 0.22).toFixed(1) + 'px');
+      });
+      b.addEventListener('pointerleave', function () { b.style.setProperty('--mx', '0px'); b.style.setProperty('--my', '0px'); });
+    });
+    document.addEventListener('pointerdown', function (e) {
+      if (e.pointerType !== 'mouse') return;
+      var r = document.createElement('span');
+      r.className = 'click-ripple'; r.setAttribute('aria-hidden', 'true');
+      r.style.left = e.clientX + 'px'; r.style.top = e.clientY + 'px';
+      document.body.appendChild(r);
+      setTimeout(function () { r.remove(); }, 700);
+    });
+    var ticking = false;
+    window.addEventListener('scroll', function () {
+      if (ticking) return; ticking = true;
+      raf(function () { root.style.setProperty('--grid-y', (window.scrollY * -0.08).toFixed(1) + 'px'); ticking = false; });
+    }, { passive: true });
+  }
+
   /* ---------- boot (each part isolated so one failure cannot break the rest) ---------- */
-  [initParticles, initNav, initPointer, initReveal].forEach(function (fn) {
+  [initParticles, initNav, initPointer, initReveal, initDecrypt, initHeadingLines, initInteractive].forEach(function (fn) {
     try { fn(); } catch (err) { if (window.console) console.warn('[jatinsec] ' + fn.name + ' skipped:', err); }
   });
 })();

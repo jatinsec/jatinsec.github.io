@@ -797,3 +797,123 @@ main, .footer, .term-page-main {
   .portrait-frame { transform: none !important; }
   ::view-transition-old(root), ::view-transition-new(root) { animation: none; }
 }
+
+/* ====================================================
+   EXTRA EFFECTS (round 2)
+   ==================================================== */
+
+/* grid drifts slowly with scroll */
+body::before { background-position: 0 var(--grid-y, 0px); }
+
+/* magnetic buttons (offset set by JS on fine pointers) */
+.btn, .term-open, .nav-terminal { translate: var(--mx, 0px) var(--my, 0px); }
+
+/* click ripple */
+.click-ripple {
+  position: fixed;
+  z-index: 9998;
+  width: 14px;
+  height: 14px;
+  margin: -7px 0 0 -7px;
+  border-radius: 50%;
+  border: 1px solid var(--accent-green);
+  box-shadow: 0 0 14px rgba(0, 230, 138, 0.6);
+  pointer-events: none;
+  animation: ripple 0.65s ease-out forwards;
+}
+@keyframes ripple { to { transform: scale(7); opacity: 0; } }
+
+/* heading underline sweep */
+.has-line { position: relative; padding-bottom: 0.6rem; }
+.has-line::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  height: 2px;
+  width: 64px;
+  background: linear-gradient(90deg, var(--accent-green), var(--accent-blue));
+  box-shadow: 0 0 12px rgba(0, 230, 138, 0.6);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.9s var(--ease-out) 0.25s;
+}
+.has-line.line-in::after { transform: scaleX(1); }
+
+/* hero title: gradient shimmer */
+.hero-title {
+  background: linear-gradient(100deg, #fff 0%, #fff 40%, #7dffc9 50%, #fff 60%, #fff 100%);
+  background-size: 250% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: shimmer 6s ease-in-out 1.5s infinite;
+}
+@keyframes shimmer { 0%, 55% { background-position: 120% 0; } 100% { background-position: -120% 0; } }
+
+/* portrait: rotating radar ring behind the frame + floating tags */
+.portrait-hero { isolation: isolate; }
+@property --ang { syntax: "<angle>"; inherits: false; initial-value: 0deg; }
+/* rotating light along the frame edge; drawn inside the frame so it can never cause overflow */
+.portrait-hero .portrait-frame::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 6;
+  border-radius: inherit;
+  padding: 2px;
+  background: conic-gradient(from var(--ang), transparent 0 68%, rgba(0, 230, 138, 0.9) 86%, rgba(34, 211, 238, 0.95) 94%, transparent 100%);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
+  pointer-events: none;
+  animation: spin 7s linear infinite;
+}
+@keyframes spin { to { --ang: 360deg; } }
+
+.float-chips { list-style: none; position: absolute; inset: 0; pointer-events: none; z-index: 5; }
+.fc {
+  position: absolute;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  color: var(--accent-green);
+  background: rgba(6, 7, 8, 0.82);
+  border: 1px solid var(--accent-green-border);
+  backdrop-filter: blur(6px);
+  padding: 0.28rem 0.6rem;
+  border-radius: 4px;
+  box-shadow: 0 8px 24px -10px rgba(0, 230, 138, 0.5);
+  white-space: nowrap;
+  animation: floaty 6s ease-in-out infinite;
+}
+.fc-1 { top: 10%; left: -9%; animation-delay: 0s; }
+.fc-2 { top: 34%; right: -10%; color: var(--accent-blue); border-color: var(--accent-blue-border); animation-delay: -1.5s; }
+.fc-3 { bottom: 26%; left: -11%; color: var(--accent-blue); border-color: var(--accent-blue-border); animation-delay: -3s; }
+.fc-4 { bottom: 9%; right: -7%; animation-delay: -4.5s; }
+@keyframes floaty { 50% { transform: translateY(-10px); } }
+
+/* cards: animated top accent line on hover */
+.focus-card { overflow: hidden; }
+.focus-card::after {
+  content: "";
+  position: absolute;
+  left: 0; top: 0;
+  height: 2px; width: 100%;
+  background: linear-gradient(90deg, var(--accent-green), var(--accent-blue));
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.5s var(--ease-out);
+}
+.focus-card:hover::after { transform: scaleX(1); }
+
+/* skill tags: lift on hover */
+.tag:hover { transform: translateY(-2px); }
+
+@media (max-width: 1100px) { .fc-1 { left: -3%; } .fc-3 { left: -4%; } .fc-2 { right: -3%; } .fc-4 { right: -2%; } }
+@media (max-width: 768px) { .float-chips { display: none; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-title { animation: none; background: none; -webkit-text-fill-color: currentColor; }
+  .portrait-hero .portrait-frame::before, .fc, .click-ripple { animation: none; }
+  .has-line::after { transform: scaleX(1); transition: none; }
+}
