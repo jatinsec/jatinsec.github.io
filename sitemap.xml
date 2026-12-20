@@ -5,10 +5,14 @@
     <loc>https://jatinsec.in/</loc>
     <lastmod>2026-12-20</lastmod>
     <image:image>
-      <image:loc>https://jatinsec.in/assets/img/jatin-patidar-cybersecurity-researcher-800.jpg</image:loc>
+      <image:loc>https://jatinsec.in/assets/img/jatin-patidar-cybersecurity-researcher-640.jpg</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://jatinsec.in/assets/img/jatin-patidar-about-640.jpg</image:loc>
     </image:image>
+  </url>
+  <url>
+    <loc>https://jatinsec.in/terminal/</loc>
+    <lastmod>2026-12-20</lastmod>
   </url>
 </urlset>

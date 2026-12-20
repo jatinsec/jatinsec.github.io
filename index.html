@@ -12,7 +12,8 @@
     content="Jatin Patidar, Jatinsec, Cybersecurity Researcher, Penetration Tester, Bug Bounty, Web Application Security, API Security, Vulnerability Research, Responsible Disclosure, IDOR, BOLA, AuthN, AuthZ, Burp Suite">
   <meta name="author" content="Jatin Patidar">
   <meta name="robots" content="index, follow, max-image-preview:large">
-  <meta name="theme-color" content="#08090b">
+  <meta name="theme-color" content="#060708">
+  <meta name="color-scheme" content="dark">
   <link rel="canonical" href="https://jatinsec.in/">
   <link rel="me" href="https://github.com/jatinsec">
   <link rel="me" href="https://www.linkedin.com/in/jatinsec/">
@@ -54,10 +55,10 @@
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
 
-  <!-- Hero photo is the LCP element: fetch it early -->
+  <!-- Hero portrait is the LCP element: fetch it early -->
   <link rel="preload" as="image" type="image/webp"
-    imagesrcset="/assets/img/jatin-patidar-cybersecurity-researcher-480.webp 480w, /assets/img/jatin-patidar-cybersecurity-researcher-800.webp 800w"
-    imagesizes="240px">
+    imagesrcset="/assets/img/jatin-patidar-cybersecurity-researcher-400.webp 400w, /assets/img/jatin-patidar-cybersecurity-researcher-640.webp 640w, /assets/img/jatin-patidar-cybersecurity-researcher-880.webp 880w"
+    imagesizes="(max-width: 1024px) 360px, 400px">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -1552,46 +1553,6 @@ ul {
 /* ====================================================
    PHOTOS & PROFILE LINKS
    ==================================================== */
-.hero-photo {
-  position: relative;
-  margin: 0 0 1.75rem;
-  width: 240px;
-  max-width: 100%;
-  aspect-ratio: 1 / 1;
-  border: 1px solid var(--border-line);
-  border-radius: 6px;
-  overflow: hidden;
-  background: var(--bg-subtle);
-}
-
-.hero-photo img,
-.about-photo img {
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-
-.hero-photo img {
-  object-position: 50% 20%;
-}
-
-.hero-photo-caption {
-  position: absolute;
-  left: 0.75rem;
-  bottom: 0.75rem;
-  display: inline-flex;
-  align-items: center;
-  gap: 0.45rem;
-  padding: 0.3rem 0.6rem;
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
-  color: var(--text-primary);
-  background: rgba(8, 9, 11, 0.78);
-  border: 1px solid var(--border-line);
-  border-radius: 3px;
-}
-
 .hero-profiles {
   list-style: none;
   display: flex;
@@ -1611,21 +1572,6 @@ ul {
 .hero-profiles a:hover {
   color: var(--accent-green);
   border-color: var(--accent-green-border);
-}
-
-.about-photo {
-  margin: 1.75rem 0 0;
-  max-width: 320px;
-  aspect-ratio: 4 / 5;
-  border: 1px solid var(--border-line);
-  border-radius: 6px;
-  overflow: hidden;
-  background: var(--bg-subtle);
-}
-
-/* The About column is taller with the photo, so it scrolls normally */
-#about .grid-left {
-  position: static;
 }
 
 .meta-links {
@@ -1648,15 +1594,6 @@ ul {
 }
 
 @media (max-width: 480px) {
-  .hero-photo {
-    width: 200px;
-  }
-}
-
-@media (max-width: 480px) {
-  .about-photo {
-    max-width: 100%;
-  }
   .contact-btns .btn {
     flex: 1 1 calc(50% - 0.75rem);
     justify-content: center;
@@ -1676,6 +1613,9 @@ ul {
 }
 
 </style>
+  <link rel="stylesheet" href="/assets/css/premium.css">
+  <script src="/assets/js/terminal.js" defer></script>
+  <script src="/assets/js/site.js" defer></script>
 
   <script type="application/ld+json">
   {
@@ -1711,8 +1651,8 @@ ul {
         "image": {
           "@type": "ImageObject",
           "@id": "https://jatinsec.in/#primaryimage",
-          "url": "https://jatinsec.in/assets/img/jatin-patidar-cybersecurity-researcher-800.jpg",
-          "width": 800,
+          "url": "https://jatinsec.in/assets/img/jatin-patidar-cybersecurity-researcher-640.jpg",
+          "width": 640,
           "height": 800,
           "caption": "Jatin Patidar"
         },
@@ -1746,21 +1686,25 @@ ul {
   <!-- HEADER / NAVIGATION -->
   <header class="header" id="header">
     <div class="container header-container">
-      <a href="#hero" class="brand" aria-label="Jatin Patidar - Home">
+      <a href="/" class="brand" aria-label="Jatinsec - Jatin Patidar - Home">
+        <img class="brand-mark" src="/favicon.svg" alt="" width="26" height="26">
         <span class="brand-name">JATIN PATIDAR</span>
+        <span class="brand-tag">// jatinsec</span>
       </a>
 
       <nav class="nav" aria-label="Main Navigation">
         <ul class="nav-list">
           <li><a href="#about" class="nav-link">About</a></li>
           <li><a href="#focus" class="nav-link">Security Focus</a></li>
-          <li><a href="#research" class="nav-link">Research</a></li>
-          <li><a href="#recognition" class="nav-link">Recognition</a></li>
-          <li><a href="#projects" class="nav-link">Projects</a></li>
           <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#research" class="nav-link">Research</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#recognition" class="nav-link">Recognition</a></li>
+          <li><a href="#writeups" class="nav-link">Write-ups</a></li>
           <li><a href="#methodology" class="nav-link">Methodology</a></li>
           <li><a href="#learning" class="nav-link">Learning</a></li>
           <li><a href="#contact" class="nav-link">Contact</a></li>
+          <li><a href="/terminal/" class="nav-link nav-terminal">&gt;_ Terminal</a></li>
         </ul>
       </nav>
 
@@ -1806,13 +1750,15 @@ ul {
         <ul class="mobile-nav-list">
           <li><a href="#about" class="mobile-nav-link">About</a></li>
           <li><a href="#focus" class="mobile-nav-link">Security Focus</a></li>
-          <li><a href="#research" class="mobile-nav-link">Research</a></li>
-          <li><a href="#recognition" class="mobile-nav-link">Recognition</a></li>
-          <li><a href="#projects" class="mobile-nav-link">Projects</a></li>
           <li><a href="#skills" class="mobile-nav-link">Skills</a></li>
+          <li><a href="#research" class="mobile-nav-link">Research</a></li>
+          <li><a href="#projects" class="mobile-nav-link">Projects</a></li>
+          <li><a href="#recognition" class="mobile-nav-link">Recognition</a></li>
+          <li><a href="#writeups" class="mobile-nav-link">Write-ups</a></li>
           <li><a href="#methodology" class="mobile-nav-link">Methodology</a></li>
           <li><a href="#learning" class="mobile-nav-link">Learning</a></li>
           <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+          <li><a href="/terminal/" class="mobile-nav-link">&gt;_ Terminal</a></li>
         </ul>
         <div class="mobile-menu-socials">
           <a href="https://github.com/jatinsec" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a>
@@ -1835,22 +1781,7 @@ ul {
       <div class="container">
         <div class="hero-layout">
 
-          <!-- Left Main Column -->
           <div class="hero-main">
-            <figure class="hero-photo">
-              <picture>
-                <source type="image/webp"
-                  srcset="/assets/img/jatin-patidar-cybersecurity-researcher-480.webp 480w, /assets/img/jatin-patidar-cybersecurity-researcher-800.webp 800w"
-                  sizes="240px">
-                <img src="/assets/img/jatin-patidar-cybersecurity-researcher-800.jpg"
-                  alt="Jatin Patidar, cybersecurity researcher and penetration tester, portrait"
-                  width="800" height="800" fetchpriority="high" decoding="async">
-              </picture>
-              <figcaption class="hero-photo-caption">
-                <span class="status-dot" aria-hidden="true"></span>
-                <span>jatinsec.in</span>
-              </figcaption>
-            </figure>
             <div class="hero-meta">
               <span class="mono-label">SECURITY RESEARCH &bull; PENETRATION TESTING</span>
             </div>
@@ -1891,9 +1822,34 @@ ul {
             </ul>
           </div>
 
-          <!-- Right Sidebar -->
-          <div class="hero-sidebar">
-            <div class="sidebar-box">
+          <!-- Portrait -->
+          <div class="hero-visual">
+            <figure class="portrait portrait-hero">
+              <div class="portrait-frame">
+                <picture>
+                  <source type="image/webp"
+                    srcset="/assets/img/jatin-patidar-cybersecurity-researcher-400.webp 400w, /assets/img/jatin-patidar-cybersecurity-researcher-640.webp 640w, /assets/img/jatin-patidar-cybersecurity-researcher-880.webp 880w"
+                    sizes="(max-width: 1024px) 360px, 400px">
+                  <img src="/assets/img/jatin-patidar-cybersecurity-researcher-640.jpg"
+                    alt="Jatin Patidar, cybersecurity researcher and penetration tester, portrait"
+                    width="640" height="800" fetchpriority="high" decoding="async">
+                </picture>
+                <span class="portrait-scan" aria-hidden="true"></span>
+                <i class="pc pc-tl" aria-hidden="true"></i><i class="pc pc-tr" aria-hidden="true"></i>
+                <i class="pc pc-bl" aria-hidden="true"></i><i class="pc pc-br" aria-hidden="true"></i>
+              </div>
+              <figcaption class="portrait-tag">
+                <span class="status-dot" aria-hidden="true"></span>
+                <span>jatinsec@researcher</span>
+              </figcaption>
+            </figure>
+          </div>
+
+        </div>
+
+        <!-- Research positioning strip -->
+        <div class="hero-strip">
+          <div class="sidebar-box">
               <div class="sidebar-header">
                 <span class="mono-label">RESEARCH POSITIONING</span>
               </div>
@@ -1924,8 +1880,34 @@ ul {
                 <span class="pill-tag">Business Logic</span>
               </div>
             </div>
-          </div>
+        </div>
+      </div>
+    </section>
 
+    <!-- ================================================
+         INTERACTIVE TERMINAL PREVIEW
+    ================================================ -->
+    <section class="section border-top" id="terminal">
+      <div class="container">
+        <div class="section-title-row">
+          <div>
+            <span class="section-tag">01 / TERMINAL</span>
+            <h2 class="section-heading">Interactive Terminal</h2>
+          </div>
+          <div class="section-header-note">
+            <a class="mono-badge term-open" href="/terminal/">OPEN FULL TERMINAL &#8599;</a>
+          </div>
+        </div>
+
+        <p class="section-intro-text">
+          Explore my profile the way I work. This is a safe, simulated shell that runs entirely in your browser
+          &ndash; type <code>help</code> to see what it can do, or tap a command below.
+        </p>
+
+        <div data-terminal data-variant="preview" data-demo="neofetch">
+          <noscript>
+            <p class="section-intro-text">The interactive terminal needs JavaScript. Everything it shows is also on this page.</p>
+          </noscript>
         </div>
       </div>
     </section>
@@ -1939,17 +1921,22 @@ ul {
 
           <!-- Left -->
           <div class="grid-left">
-            <span class="section-tag">01 / ABOUT</span>
+            <span class="section-tag">02 / ABOUT</span>
             <h2 class="section-heading">About Me</h2>
-            <figure class="about-photo">
-              <picture>
-                <source type="image/webp"
-                  srcset="/assets/img/jatin-patidar-about-400.webp 400w, /assets/img/jatin-patidar-about-640.webp 640w, /assets/img/jatin-patidar-about-820.webp 820w"
-                  sizes="(max-width: 480px) 90vw, 320px">
-                <img src="/assets/img/jatin-patidar-about-640.jpg"
-                  alt="Jatin Patidar, independent cybersecurity researcher from India"
-                  width="640" height="800" loading="lazy" decoding="async">
-              </picture>
+            <figure class="portrait portrait-about">
+              <div class="portrait-frame">
+                <picture>
+                  <source type="image/webp"
+                    srcset="/assets/img/jatin-patidar-about-400.webp 400w, /assets/img/jatin-patidar-about-640.webp 640w, /assets/img/jatin-patidar-about-760.webp 760w"
+                    sizes="(max-width: 480px) 90vw, 340px">
+                  <img src="/assets/img/jatin-patidar-about-640.jpg"
+                    alt="Jatin Patidar, independent cybersecurity researcher from India"
+                    width="640" height="800" loading="lazy" decoding="async">
+                </picture>
+                <span class="portrait-scan" aria-hidden="true"></span>
+                <i class="pc pc-tl" aria-hidden="true"></i><i class="pc pc-tr" aria-hidden="true"></i>
+                <i class="pc pc-bl" aria-hidden="true"></i><i class="pc pc-br" aria-hidden="true"></i>
+              </div>
             </figure>
             <div class="meta-list">
               <div class="meta-row">
@@ -2038,7 +2025,7 @@ ul {
       <div class="container">
         <div class="section-title-row">
           <div>
-            <span class="section-tag">02 / FOCUS</span>
+            <span class="section-tag">03 / FOCUS</span>
             <h2 class="section-heading">Web &amp; API Security Focus</h2>
           </div>
           <div class="section-header-note">
@@ -2178,13 +2165,142 @@ ul {
     </section>
 
     <!-- ================================================
+         5. TECHNICAL SKILLS
+    ================================================ -->
+    <section class="section border-top" id="skills">
+      <div class="container">
+        <div class="editorial-grid">
+
+          <div class="grid-left">
+            <span class="section-tag">04 / SKILLS</span>
+            <h2 class="section-heading">Technical Skills</h2>
+            <p class="section-subtext">
+              Organised capabilities across web application security, API testing, reconnaissance, scripting
+              and defensive fundamentals. Strongest with Burp Suite, Subfinder, httpx, Nuclei and curl, and still
+              building depth elsewhere.
+            </p>
+          </div>
+
+          <div class="grid-right">
+            <div class="skills-rows">
+
+              <div class="skill-category-row">
+                <div class="skill-cat-title">WEB APPLICATION SECURITY</div>
+                <div class="skill-tags-wrap">
+                  <span class="tag">OWASP Top 10</span>
+                  <span class="tag">XSS</span>
+                  <span class="tag">SQL Injection</span>
+                  <span class="tag">CSRF</span>
+                  <span class="tag">SSRF</span>
+                  <span class="tag">IDOR / BOLA</span>
+                  <span class="tag">Authentication &amp; Authorisation</span>
+                  <span class="tag">OAuth</span>
+                  <span class="tag">JWT</span>
+                  <span class="tag">Access Control</span>
+                  <span class="tag">Business Logic</span>
+                  <span class="tag">HTTP Parameter Pollution</span>
+                  <span class="tag">CORS Misconfiguration</span>
+                  <span class="tag">File Upload Security</span>
+                </div>
+              </div>
+
+              <div class="skill-category-row">
+                <div class="skill-cat-title">API SECURITY</div>
+                <div class="skill-tags-wrap">
+                  <span class="tag">REST APIs</span>
+                  <span class="tag">GraphQL</span>
+                  <span class="tag">API Authentication</span>
+                  <span class="tag">API Authorisation</span>
+                  <span class="tag">BOLA</span>
+                  <span class="tag">Rate Limiting</span>
+                  <span class="tag">API Enumeration</span>
+                  <span class="tag">JSON / HTTP</span>
+                </div>
+              </div>
+
+              <div class="skill-category-row">
+                <div class="skill-cat-title">RECONNAISSANCE &amp; BUG HUNTING TOOLS</div>
+                <div class="skill-tags-wrap">
+                  <span class="tag tag-accent">Burp Suite</span>
+                  <span class="tag">OWASP ZAP</span>
+                  <span class="tag tag-accent">curl</span>
+                  <span class="tag tag-accent">Nuclei</span>
+                  <span class="tag">FFUF</span>
+                  <span class="tag tag-accent">httpx</span>
+                  <span class="tag tag-accent">Subfinder</span>
+                  <span class="tag">Amass</span>
+                  <span class="tag">Assetfinder</span>
+                  <span class="tag">Katana</span>
+                  <span class="tag">Wayback / GAU</span>
+                  <span class="tag">Nmap</span>
+                  <span class="tag">DNSX</span>
+                  <span class="tag">Dalfox</span>
+                </div>
+              </div>
+
+              <div class="skill-category-row">
+                <div class="skill-cat-title">PROGRAMMING &amp; AUTOMATION</div>
+                <div class="skill-tags-wrap">
+                  <span class="tag tag-accent">Python</span>
+                  <span class="tag">Bash</span>
+                  <span class="tag">PowerShell</span>
+                  <span class="tag">JavaScript</span>
+                  <span class="tag">Go</span>
+                </div>
+              </div>
+
+              <div class="skill-category-row">
+                <div class="skill-cat-title">NETWORK &amp; SYSTEM SECURITY</div>
+                <div class="skill-tags-wrap">
+                  <span class="tag">TCP/IP</span>
+                  <span class="tag">DNS</span>
+                  <span class="tag">HTTP / HTTPS</span>
+                  <span class="tag">TLS</span>
+                  <span class="tag">Linux</span>
+                  <span class="tag">Kali Linux</span>
+                  <span class="tag">Ubuntu / WSL</span>
+                  <span class="tag">Windows</span>
+                  <span class="tag">Wireshark</span>
+                </div>
+              </div>
+
+              <div class="skill-category-row">
+                <div class="skill-cat-title">REPORTING &amp; DISCLOSURE</div>
+                <div class="skill-tags-wrap">
+                  <span class="tag">Reproducible PoC Write-ups</span>
+                  <span class="tag">CVSS Scoring</span>
+                  <span class="tag">Impact Assessment</span>
+                  <span class="tag">Scope Verification</span>
+                  <span class="tag">Responsible Disclosure Workflow</span>
+                </div>
+              </div>
+
+              <div class="skill-category-row">
+                <div class="skill-cat-title">DEFENSIVE SECURITY FUNDAMENTALS</div>
+                <div class="skill-tags-wrap">
+                  <span class="tag">SIEM Concepts</span>
+                  <span class="tag">Log Analysis</span>
+                  <span class="tag">Vulnerability Management</span>
+                  <span class="tag">Threat Intelligence</span>
+                  <span class="tag">MITRE ATT&amp;CK Concepts</span>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================
          4. SECURITY RESEARCH & SELECTED FINDINGS
     ================================================ -->
     <section class="section border-top" id="research">
       <div class="container">
         <div class="section-title-row">
           <div>
-            <span class="section-tag">03 / FINDINGS</span>
+            <span class="section-tag">05 / FINDINGS</span>
             <h2 class="section-heading">Security Research &amp; Selected Findings</h2>
           </div>
           <div class="section-header-note">
@@ -2358,21 +2474,110 @@ ul {
           </div>
         </div>
 
-        <!-- Write-ups -->
-        <div class="platform-bar bar-spaced" id="writeups">
-          <div class="platform-text">
-            <span class="platform-label">WRITE-UPS &amp; PUBLICATIONS</span>
-            <p class="platform-summary">
-              Technical write-ups and research notes are published only after a fix is in place and disclosure is
-              permitted by the programme. Private reports, program details and customer data are never published.
+
+      </div>
+    </section>
+
+    <!-- ================================================
+         4b. PROJECTS
+    ================================================ -->
+    <section class="section border-top" id="projects">
+      <div class="container">
+        <div class="section-title-row">
+          <div>
+            <span class="section-tag">06 / PROJECTS</span>
+            <h2 class="section-heading">Selected Original Projects</h2>
+          </div>
+          <div class="section-header-note">
+            <span class="mono-badge">OPEN SOURCE</span>
+          </div>
+        </div>
+
+        <p class="section-intro-text">
+          Tools and research built to support authorised testing and lab work. They are intended for authorised
+          testing and lab use only.
+        </p>
+
+        <div class="focus-grid">
+
+          <div class="focus-card">
+            <div class="focus-card-header">
+              <span class="focus-index">01</span>
+              <span class="focus-cat-tag">RECON ORGANISER</span>
+            </div>
+            <h3 class="focus-card-title">ReconFlow</h3>
+            <p class="focus-card-desc">
+              Organises authorised-scope recon results: normalises targets, validates scope, parses existing scan
+              output (it is not a scanner) and exports JSON/CSV.
             </p>
+            <div class="card-links">
+              <a class="card-link" href="https://github.com/jatinsec/ReconFlow" target="_blank"
+                rel="noopener noreferrer">GitHub &#8599;</a>
+            </div>
           </div>
-          <div class="platform-links">
-            <a href="https://medium.com/@jatin.security" target="_blank" rel="noopener noreferrer"
-              class="platform-link">Medium Write-ups &#8599;</a>
-            <a href="https://github.com/jatinsec" target="_blank" rel="noopener noreferrer"
-              class="platform-link">Research on GitHub &#8599;</a>
+
+          <div class="focus-card">
+            <div class="focus-card-header">
+              <span class="focus-index">02</span>
+              <span class="focus-cat-tag">API ASSESSMENT</span>
+            </div>
+            <h3 class="focus-card-title">API-Sentinel</h3>
+            <p class="focus-card-desc">
+              Checklist-driven API assessment tracker with Markdown and JSON report generation, demonstrated on a
+              local lab API.
+            </p>
+            <div class="card-links">
+              <a class="card-link" href="https://github.com/jatinsec/API-Sentinel" target="_blank"
+                rel="noopener noreferrer">GitHub &#8599;</a>
+            </div>
           </div>
+
+          <div class="focus-card">
+            <div class="focus-card-header">
+              <span class="focus-index">03</span>
+              <span class="focus-cat-tag">DETECTION LAB</span>
+            </div>
+            <h3 class="focus-card-title">PurpleTrace</h3>
+            <p class="focus-card-desc">
+              Lab toolkit that generates benign events to validate logging and detection rules, with
+              investigation steps for each scenario.
+            </p>
+            <div class="card-links">
+              <a class="card-link" href="https://github.com/jatinsec/PurpleTrace" target="_blank"
+                rel="noopener noreferrer">GitHub &#8599;</a>
+            </div>
+          </div>
+
+          <div class="focus-card">
+            <div class="focus-card-header">
+              <span class="focus-index">04</span>
+              <span class="focus-cat-tag">RECON HELPER</span>
+            </div>
+            <h3 class="focus-card-title">google-dork-generator</h3>
+            <p class="focus-card-desc">
+              Google dork generator for authorised bug bounty reconnaissance.
+            </p>
+            <div class="card-links">
+              <a class="card-link" href="https://github.com/jatinsec/google-dork-generator" target="_blank"
+                rel="noopener noreferrer">GitHub &#8599;</a>
+            </div>
+          </div>
+
+          <div class="focus-card">
+            <div class="focus-card-header">
+              <span class="focus-index">05</span>
+              <span class="focus-cat-tag">RESEARCH</span>
+            </div>
+            <h3 class="focus-card-title">v8-string-memory-research</h3>
+            <p class="focus-card-desc">
+              Research with a Node.js cross-check on V8 SlicedString and ConsString substring memory retention.
+            </p>
+            <div class="card-links">
+              <a class="card-link" href="https://github.com/jatinsec/v8-string-memory-research" target="_blank"
+                rel="noopener noreferrer">GitHub &#8599;</a>
+            </div>
+          </div>
+
         </div>
 
       </div>
@@ -2385,7 +2590,7 @@ ul {
       <div class="container">
         <div class="section-title-row">
           <div>
-            <span class="section-tag">04 / RECOGNITION</span>
+            <span class="section-tag">07 / RECOGNITION</span>
             <h2 class="section-heading">Recognition &amp; Certifications</h2>
           </div>
           <div class="section-header-note">
@@ -2498,236 +2703,36 @@ ul {
     </section>
 
     <!-- ================================================
-         4b. PROJECTS
+         WRITE-UPS & PUBLICATIONS
     ================================================ -->
-    <section class="section border-top" id="projects">
+    <section class="section border-top" id="writeups">
       <div class="container">
         <div class="section-title-row">
           <div>
-            <span class="section-tag">05 / PROJECTS</span>
-            <h2 class="section-heading">Selected Original Projects</h2>
+            <span class="section-tag">08 / WRITE-UPS</span>
+            <h2 class="section-heading">Write-ups &amp; Publications</h2>
           </div>
           <div class="section-header-note">
-            <span class="mono-badge">OPEN SOURCE</span>
+            <span class="mono-badge">RESPONSIBLE RESEARCH</span>
           </div>
         </div>
 
-        <p class="section-intro-text">
-          Tools and research built to support authorised testing and lab work. They are intended for authorised
-          testing and lab use only.
-        </p>
-
-        <div class="focus-grid">
-
-          <div class="focus-card">
-            <div class="focus-card-header">
-              <span class="focus-index">01</span>
-              <span class="focus-cat-tag">RECON ORGANISER</span>
-            </div>
-            <h3 class="focus-card-title">ReconFlow</h3>
-            <p class="focus-card-desc">
-              Organises authorised-scope recon results: normalises targets, validates scope, parses existing scan
-              output (it is not a scanner) and exports JSON/CSV.
+        <div class="platform-bar">
+          <div class="platform-text">
+            <span class="platform-label">WRITE-UPS &amp; PUBLICATIONS</span>
+            <p class="platform-summary">
+              Technical write-ups and research notes are published only after a fix is in place and disclosure is
+              permitted by the programme. Private reports, program details and customer data are never published.
             </p>
-            <div class="card-links">
-              <a class="card-link" href="https://github.com/jatinsec/ReconFlow" target="_blank"
-                rel="noopener noreferrer">GitHub &#8599;</a>
-            </div>
           </div>
-
-          <div class="focus-card">
-            <div class="focus-card-header">
-              <span class="focus-index">02</span>
-              <span class="focus-cat-tag">API ASSESSMENT</span>
-            </div>
-            <h3 class="focus-card-title">API-Sentinel</h3>
-            <p class="focus-card-desc">
-              Checklist-driven API assessment tracker with Markdown and JSON report generation, demonstrated on a
-              local lab API.
-            </p>
-            <div class="card-links">
-              <a class="card-link" href="https://github.com/jatinsec/API-Sentinel" target="_blank"
-                rel="noopener noreferrer">GitHub &#8599;</a>
-            </div>
+          <div class="platform-links">
+            <a href="https://medium.com/@jatin.security" target="_blank" rel="noopener noreferrer"
+              class="platform-link">Medium Write-ups &#8599;</a>
+            <a href="https://github.com/jatinsec" target="_blank" rel="noopener noreferrer"
+              class="platform-link">Research on GitHub &#8599;</a>
           </div>
-
-          <div class="focus-card">
-            <div class="focus-card-header">
-              <span class="focus-index">03</span>
-              <span class="focus-cat-tag">DETECTION LAB</span>
-            </div>
-            <h3 class="focus-card-title">PurpleTrace</h3>
-            <p class="focus-card-desc">
-              Lab toolkit that generates benign events to validate logging and detection rules, with
-              investigation steps for each scenario.
-            </p>
-            <div class="card-links">
-              <a class="card-link" href="https://github.com/jatinsec/PurpleTrace" target="_blank"
-                rel="noopener noreferrer">GitHub &#8599;</a>
-            </div>
-          </div>
-
-          <div class="focus-card">
-            <div class="focus-card-header">
-              <span class="focus-index">04</span>
-              <span class="focus-cat-tag">RECON HELPER</span>
-            </div>
-            <h3 class="focus-card-title">google-dork-generator</h3>
-            <p class="focus-card-desc">
-              Google dork generator for authorised bug bounty reconnaissance.
-            </p>
-            <div class="card-links">
-              <a class="card-link" href="https://github.com/jatinsec/google-dork-generator" target="_blank"
-                rel="noopener noreferrer">GitHub &#8599;</a>
-            </div>
-          </div>
-
-          <div class="focus-card">
-            <div class="focus-card-header">
-              <span class="focus-index">05</span>
-              <span class="focus-cat-tag">RESEARCH</span>
-            </div>
-            <h3 class="focus-card-title">v8-string-memory-research</h3>
-            <p class="focus-card-desc">
-              Research with a Node.js cross-check on V8 SlicedString and ConsString substring memory retention.
-            </p>
-            <div class="card-links">
-              <a class="card-link" href="https://github.com/jatinsec/v8-string-memory-research" target="_blank"
-                rel="noopener noreferrer">GitHub &#8599;</a>
-            </div>
-          </div>
-
         </div>
 
-      </div>
-    </section>
-
-    <!-- ================================================
-         5. TECHNICAL SKILLS
-    ================================================ -->
-    <section class="section border-top" id="skills">
-      <div class="container">
-        <div class="editorial-grid">
-
-          <div class="grid-left">
-            <span class="section-tag">06 / SKILLS</span>
-            <h2 class="section-heading">Technical Skills</h2>
-            <p class="section-subtext">
-              Organised capabilities across web application security, API testing, reconnaissance, scripting
-              and defensive fundamentals. Strongest with Burp Suite, Subfinder, httpx, Nuclei and curl, and still
-              building depth elsewhere.
-            </p>
-          </div>
-
-          <div class="grid-right">
-            <div class="skills-rows">
-
-              <div class="skill-category-row">
-                <div class="skill-cat-title">WEB APPLICATION SECURITY</div>
-                <div class="skill-tags-wrap">
-                  <span class="tag">OWASP Top 10</span>
-                  <span class="tag">XSS</span>
-                  <span class="tag">SQL Injection</span>
-                  <span class="tag">CSRF</span>
-                  <span class="tag">SSRF</span>
-                  <span class="tag">IDOR / BOLA</span>
-                  <span class="tag">Authentication &amp; Authorisation</span>
-                  <span class="tag">OAuth</span>
-                  <span class="tag">JWT</span>
-                  <span class="tag">Access Control</span>
-                  <span class="tag">Business Logic</span>
-                  <span class="tag">HTTP Parameter Pollution</span>
-                  <span class="tag">CORS Misconfiguration</span>
-                  <span class="tag">File Upload Security</span>
-                </div>
-              </div>
-
-              <div class="skill-category-row">
-                <div class="skill-cat-title">API SECURITY</div>
-                <div class="skill-tags-wrap">
-                  <span class="tag">REST APIs</span>
-                  <span class="tag">GraphQL</span>
-                  <span class="tag">API Authentication</span>
-                  <span class="tag">API Authorisation</span>
-                  <span class="tag">BOLA</span>
-                  <span class="tag">Rate Limiting</span>
-                  <span class="tag">API Enumeration</span>
-                  <span class="tag">JSON / HTTP</span>
-                </div>
-              </div>
-
-              <div class="skill-category-row">
-                <div class="skill-cat-title">RECONNAISSANCE &amp; BUG HUNTING TOOLS</div>
-                <div class="skill-tags-wrap">
-                  <span class="tag tag-accent">Burp Suite</span>
-                  <span class="tag">OWASP ZAP</span>
-                  <span class="tag tag-accent">curl</span>
-                  <span class="tag tag-accent">Nuclei</span>
-                  <span class="tag">FFUF</span>
-                  <span class="tag tag-accent">httpx</span>
-                  <span class="tag tag-accent">Subfinder</span>
-                  <span class="tag">Amass</span>
-                  <span class="tag">Assetfinder</span>
-                  <span class="tag">Katana</span>
-                  <span class="tag">Wayback / GAU</span>
-                  <span class="tag">Nmap</span>
-                  <span class="tag">DNSX</span>
-                  <span class="tag">Dalfox</span>
-                </div>
-              </div>
-
-              <div class="skill-category-row">
-                <div class="skill-cat-title">PROGRAMMING &amp; AUTOMATION</div>
-                <div class="skill-tags-wrap">
-                  <span class="tag tag-accent">Python</span>
-                  <span class="tag">Bash</span>
-                  <span class="tag">PowerShell</span>
-                  <span class="tag">JavaScript</span>
-                  <span class="tag">Go</span>
-                </div>
-              </div>
-
-              <div class="skill-category-row">
-                <div class="skill-cat-title">NETWORK &amp; SYSTEM SECURITY</div>
-                <div class="skill-tags-wrap">
-                  <span class="tag">TCP/IP</span>
-                  <span class="tag">DNS</span>
-                  <span class="tag">HTTP / HTTPS</span>
-                  <span class="tag">TLS</span>
-                  <span class="tag">Linux</span>
-                  <span class="tag">Kali Linux</span>
-                  <span class="tag">Ubuntu / WSL</span>
-                  <span class="tag">Windows</span>
-                  <span class="tag">Wireshark</span>
-                </div>
-              </div>
-
-              <div class="skill-category-row">
-                <div class="skill-cat-title">REPORTING &amp; DISCLOSURE</div>
-                <div class="skill-tags-wrap">
-                  <span class="tag">Reproducible PoC Write-ups</span>
-                  <span class="tag">CVSS Scoring</span>
-                  <span class="tag">Impact Assessment</span>
-                  <span class="tag">Scope Verification</span>
-                  <span class="tag">Responsible Disclosure Workflow</span>
-                </div>
-              </div>
-
-              <div class="skill-category-row">
-                <div class="skill-cat-title">DEFENSIVE SECURITY FUNDAMENTALS</div>
-                <div class="skill-tags-wrap">
-                  <span class="tag">SIEM Concepts</span>
-                  <span class="tag">Log Analysis</span>
-                  <span class="tag">Vulnerability Management</span>
-                  <span class="tag">Threat Intelligence</span>
-                  <span class="tag">MITRE ATT&amp;CK Concepts</span>
-                </div>
-              </div>
-
-            </div>
-          </div>
-
-        </div>
       </div>
     </section>
 
@@ -2738,7 +2743,7 @@ ul {
       <div class="container">
         <div class="section-title-row">
           <div>
-            <span class="section-tag">07 / METHODOLOGY</span>
+            <span class="section-tag">09 / METHODOLOGY</span>
             <h2 class="section-heading">How I Approach Security Research</h2>
           </div>
         </div>
@@ -2798,7 +2803,7 @@ ul {
         <div class="editorial-grid">
 
           <div class="grid-left">
-            <span class="section-tag">08 / PRACTICE</span>
+            <span class="section-tag">10 / PRACTICE</span>
             <h2 class="section-heading">Independent Security Research</h2>
             <div class="education-block">
               <h3 class="edu-degree">Independent Cybersecurity Researcher</h3>
@@ -2887,7 +2892,7 @@ ul {
     <section class="section border-top" id="contact">
       <div class="container">
         <div class="contact-editorial">
-          <span class="section-tag">09 / GET IN TOUCH</span>
+          <span class="section-tag">11 / GET IN TOUCH</span>
           <h2 class="contact-heading">&ldquo;Let&rsquo;s talk security.&rdquo;</h2>
           <p class="contact-sub">
             Open to entry-level penetration testing and application security roles, and to security research
@@ -2947,6 +2952,10 @@ ul {
         <a href="https://parkingnearme.online/jatin-patidar/" target="_blank" rel="noopener noreferrer">Founder Profile</a>
         <span class="footer-sep">&bull;</span>
         <a href="mailto:jatin.security@gmail.com">Email</a>
+        <span class="footer-sep">&bull;</span>
+        <a href="/terminal/">Terminal</a>
+        <span class="footer-sep">&bull;</span>
+        <a href="#hero">Back to top &uarr;</a>
       </div>
 
       <div class="footer-right">
