@@ -3,30 +3,61 @@
 
 <head>
   <meta charset="UTF-8">
-  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Jatin Patidar | Cybersecurity Researcher &amp; Penetration Tester</title>
+  <title>Jatin Patidar (Jatinsec) | Cybersecurity Researcher &amp; Penetration Tester</title>
 
-  <meta name="title" content="Jatin Patidar | Cybersecurity Researcher &amp; Penetration Tester">
   <meta name="description"
     content="Jatin Patidar is a cybersecurity researcher focused on web application and API security, vulnerability research and responsible disclosure. Swisscom Hall of Fame. eCPPT, eWPTX and eJPT certified.">
   <meta name="keywords"
-    content="Jatin Patidar, Cybersecurity Researcher, Penetration Tester, Bug Bounty, Web Application Security, API Security, Vulnerability Research, Responsible Disclosure, IDOR, BOLA, AuthN, AuthZ, Burp Suite">
+    content="Jatin Patidar, Jatinsec, Cybersecurity Researcher, Penetration Tester, Bug Bounty, Web Application Security, API Security, Vulnerability Research, Responsible Disclosure, IDOR, BOLA, AuthN, AuthZ, Burp Suite">
   <meta name="author" content="Jatin Patidar">
+  <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="theme-color" content="#08090b">
+  <link rel="canonical" href="https://jatinsec.in/">
+  <link rel="me" href="https://github.com/jatinsec">
+  <link rel="me" href="https://www.linkedin.com/in/jatinsec/">
+  <link rel="me" href="https://www.instagram.com/jatinsec/">
+  <link rel="me" href="https://medium.com/@jatin.security">
 
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://jatinsec.github.io/">
-  <meta property="og:title" content="Jatin Patidar | Cybersecurity Researcher &amp; Penetration Tester">
+  <!-- Search engine verification: paste the tokens from Google Search Console / Bing Webmaster Tools here
+  <meta name="google-site-verification" content="">
+  <meta name="msvalidate.01" content="">
+  -->
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="profile">
+  <meta property="og:site_name" content="Jatinsec">
+  <meta property="og:locale" content="en_IN">
+  <meta property="og:url" content="https://jatinsec.in/">
+  <meta property="og:title" content="Jatin Patidar (Jatinsec) | Cybersecurity Researcher &amp; Penetration Tester">
   <meta property="og:description"
     content="Finding security weaknesses before attackers do. Cybersecurity researcher focused on Web &amp; API security, IDOR/BOLA, and responsible disclosure.">
+  <meta property="og:image" content="https://jatinsec.in/assets/img/jatin-patidar-og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Jatin Patidar, cybersecurity researcher and penetration tester">
+  <meta property="profile:first_name" content="Jatin">
+  <meta property="profile:last_name" content="Patidar">
+  <meta property="profile:username" content="jatinsec">
 
-  <meta property="twitter:card" content="summary_large_image">
-  <meta property="twitter:title" content="Jatin Patidar | Cybersecurity Researcher &amp; Penetration Tester">
-  <meta property="twitter:description"
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Jatin Patidar (Jatinsec) | Cybersecurity Researcher &amp; Penetration Tester">
+  <meta name="twitter:description"
     content="Finding security weaknesses before attackers do. Cybersecurity researcher focused on Web &amp; API security, IDOR/BOLA, and responsible disclosure.">
+  <meta name="twitter:image" content="https://jatinsec.in/assets/img/jatin-patidar-og.jpg">
+  <meta name="twitter:image:alt" content="Jatin Patidar, cybersecurity researcher and penetration tester">
 
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0Ij4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0ic2hpZWxkR3JhZCIgeDE9IjAlIiB5MT0iMCUiIHgyPSIxMDAlIiB5Mj0iMTAwJSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiMwMGZmOWQiIC8+CiAgICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzAwYjRkOCIgLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImJnR3JhZCIgeDE9IjAlIiB5MT0iMCUiIHgyPSIxMDAlIiB5Mj0iMTAwJSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiMwYTBmMTYiIC8+CiAgICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzA1MDgwYyIgLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgogIAogIDwhLS0gT3V0ZXIgU2hpZWxkIEJvcmRlciAtLT4KICA8cGF0aCBkPSJNMzIgNCBMNTYgMTQgQzU2IDM4IDQ2IDU0IDMyIDYwIEMxOCA1NCA4IDM4IDggMTQgWiIgCiAgICAgICAgZmlsbD0idXJsKCNiZ0dyYWQpIiAKICAgICAgICBzdHJva2U9InVybCgjc2hpZWxkR3JhZCkiIAogICAgICAgIHN0cm9rZS13aWR0aD0iMyIvPgogICAgICAgIAogIDwhLS0gSW5uZXIgU2hpZWxkIERldGFpbCAtLT4KICA8cGF0aCBkPSJNMzIgMTAgTDUwIDE4IEM1MCAzNiA0MiA0OSAzMiA1NCBDMjIgNDkgMTQgMzYgMTQgMTggWiIgCiAgICAgICAgZmlsbD0ibm9uZSIgCiAgICAgICAgc3Ryb2tlPSIjMWEyZTNiIiAKICAgICAgICBzdHJva2Utd2lkdGg9IjEuNSIgCiAgICAgICAgc3Ryb2tlLWRhc2hhcnJheT0iMyAyIiAvPgoKICA8IS0tIFRlcm1pbmFsIFByb21wdCBTeW1ib2w6ID5fIC0tPgogIDxwYXRoIGQ9Ik0yMiAyNCBMMjkgMzEgTDIyIDM4IiAKICAgICAgICBmaWxsPSJub25lIiAKICAgICAgICBzdHJva2U9IiMwMGZmOWQiIAogICAgICAgIHN0cm9rZS13aWR0aD0iMy41IiAKICAgICAgICBzdHJva2UtbGluZWNhcD0icm91bmQiIAogICAgICAgIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KICAgICAgICAKICA8bGluZSB4MT0iMzMiIHkxPSIzOCIgeDI9IjQyIiB5Mj0iMzgiIAogICAgICAgIHN0cm9rZT0iIzAwYjRkOCIgCiAgICAgICAgc3Ryb2tlLXdpZHRoPSIzLjUiIAogICAgICAgIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgo8L3N2Zz4K">
+  <!-- Icons -->
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+
+  <!-- Hero photo is the LCP element: fetch it early -->
+  <link rel="preload" as="image" type="image/webp"
+    imagesrcset="/assets/img/jatin-patidar-cybersecurity-researcher-480.webp 480w, /assets/img/jatin-patidar-cybersecurity-researcher-800.webp 800w"
+    imagesizes="240px">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -1518,6 +1549,123 @@ ul {
   .header-socials { display: none; }
 }
 
+/* ====================================================
+   PHOTOS & PROFILE LINKS
+   ==================================================== */
+.hero-photo {
+  position: relative;
+  margin: 0 0 1.75rem;
+  width: 240px;
+  max-width: 100%;
+  aspect-ratio: 1 / 1;
+  border: 1px solid var(--border-line);
+  border-radius: 6px;
+  overflow: hidden;
+  background: var(--bg-subtle);
+}
+
+.hero-photo img,
+.about-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero-photo img {
+  object-position: 50% 20%;
+}
+
+.hero-photo-caption {
+  position: absolute;
+  left: 0.75rem;
+  bottom: 0.75rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.3rem 0.6rem;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--text-primary);
+  background: rgba(8, 9, 11, 0.78);
+  border: 1px solid var(--border-line);
+  border-radius: 3px;
+}
+
+.hero-profiles {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.1rem;
+  margin-top: 1.25rem;
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+}
+
+.hero-profiles a {
+  color: var(--text-secondary);
+  border-bottom: 1px solid var(--border-line-hover);
+  padding-bottom: 1px;
+}
+
+.hero-profiles a:hover {
+  color: var(--accent-green);
+  border-color: var(--accent-green-border);
+}
+
+.about-photo {
+  margin: 1.75rem 0 0;
+  max-width: 320px;
+  aspect-ratio: 4 / 5;
+  border: 1px solid var(--border-line);
+  border-radius: 6px;
+  overflow: hidden;
+  background: var(--bg-subtle);
+}
+
+/* The About column is taller with the photo, so it scrolls normally */
+#about .grid-left {
+  position: static;
+}
+
+.meta-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 0.9rem;
+}
+
+.meta-links a {
+  color: var(--accent-blue);
+  border-bottom: 1px solid var(--accent-blue-border);
+}
+
+.meta-links a:hover {
+  color: var(--text-primary);
+}
+
+.footer-links {
+  flex-wrap: wrap;
+}
+
+@media (max-width: 480px) {
+  .hero-photo {
+    width: 200px;
+  }
+}
+
+@media (max-width: 480px) {
+  .about-photo {
+    max-width: 100%;
+  }
+  .contact-btns .btn {
+    flex: 1 1 calc(50% - 0.75rem);
+    justify-content: center;
+    padding-left: 0.6rem;
+    padding-right: 0.6rem;
+    white-space: nowrap;
+  }
+}
+
 /* Reduced Motion Preference */
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
@@ -1532,27 +1680,63 @@ ul {
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Jatin Patidar",
-    "jobTitle": "Cybersecurity Researcher & Penetration Tester",
-    "email": "mailto:jatin.security@gmail.com",
-    "url": "https://jatinsec.github.io/",
-    "sameAs": [
-      "https://github.com/jatinsec",
-      "https://www.linkedin.com/in/jatinsec/"
-    ],
-    "knowsAbout": [
-      "Web Application Security",
-      "API Security",
-      "Vulnerability Research",
-      "Responsible Disclosure",
-      "Penetration Testing",
-      "IDOR / BOLA",
-      "Authentication & Authorisation",
-      "Account Security",
-      "Rate Limiting"
-    ],
-    "description": "Jatin Patidar is an independent cybersecurity researcher focused on web application security, API security, vulnerability research and responsible disclosure."
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://jatinsec.in/#website",
+        "url": "https://jatinsec.in/",
+        "name": "Jatinsec",
+        "alternateName": "Jatin Patidar",
+        "inLanguage": "en",
+        "publisher": { "@id": "https://jatinsec.in/#person" }
+      },
+      {
+        "@type": "ProfilePage",
+        "@id": "https://jatinsec.in/#profilepage",
+        "url": "https://jatinsec.in/",
+        "name": "Jatin Patidar (Jatinsec) | Cybersecurity Researcher & Penetration Tester",
+        "inLanguage": "en",
+        "isPartOf": { "@id": "https://jatinsec.in/#website" },
+        "mainEntity": { "@id": "https://jatinsec.in/#person" },
+        "primaryImageOfPage": { "@id": "https://jatinsec.in/#primaryimage" }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://jatinsec.in/#person",
+        "name": "Jatin Patidar",
+        "alternateName": "Jatinsec",
+        "jobTitle": "Cybersecurity Researcher & Penetration Tester",
+        "email": "mailto:jatin.security@gmail.com",
+        "url": "https://jatinsec.in/",
+        "image": {
+          "@type": "ImageObject",
+          "@id": "https://jatinsec.in/#primaryimage",
+          "url": "https://jatinsec.in/assets/img/jatin-patidar-cybersecurity-researcher-800.jpg",
+          "width": 800,
+          "height": 800,
+          "caption": "Jatin Patidar"
+        },
+        "sameAs": [
+          "https://github.com/jatinsec",
+          "https://www.linkedin.com/in/jatinsec/",
+          "https://www.instagram.com/jatinsec/",
+          "https://medium.com/@jatin.security",
+          "https://parkingnearme.online/jatin-patidar/"
+        ],
+        "knowsAbout": [
+          "Web Application Security",
+          "API Security",
+          "Vulnerability Research",
+          "Responsible Disclosure",
+          "Penetration Testing",
+          "IDOR / BOLA",
+          "Authentication & Authorisation",
+          "Account Security",
+          "Rate Limiting"
+        ],
+        "description": "Jatin Patidar is an independent cybersecurity researcher focused on web application security, API security, vulnerability research and responsible disclosure."
+      }
+    ]
   }
   </script>
 </head>
@@ -1593,6 +1777,20 @@ ul {
             <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
           </svg>
         </a>
+        <a href="https://medium.com/@jatin.security" target="_blank" rel="noopener noreferrer me"
+          class="header-icon-link" title="Medium" aria-label="Medium Write-ups">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+            <path d="M13.54 12a6.8 6.8 0 0 1-6.77 6.82A6.8 6.8 0 0 1 0 12a6.8 6.8 0 0 1 6.77-6.82A6.8 6.8 0 0 1 13.54 12zm7.42 0c0 3.54-1.51 6.42-3.38 6.42-1.87 0-3.39-2.88-3.39-6.42s1.52-6.42 3.39-6.42 3.38 2.88 3.38 6.42zM24 12c0 3.17-.53 5.75-1.19 5.75-.66 0-1.19-2.58-1.19-5.75s.53-5.75 1.19-5.75C23.47 6.25 24 8.83 24 12z"/>
+          </svg>
+        </a>
+        <a href="https://www.instagram.com/jatinsec/" target="_blank" rel="noopener noreferrer me"
+          class="header-icon-link" title="Instagram" aria-label="Instagram Profile">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+            <circle cx="12" cy="12" r="4.2"/>
+            <circle cx="17.6" cy="6.4" r="0.9" fill="currentColor" stroke="none"/>
+          </svg>
+        </a>
       </div>
 
       <button class="mobile-menu-btn" id="mobileMenuBtn"
@@ -1619,6 +1817,9 @@ ul {
         <div class="mobile-menu-socials">
           <a href="https://github.com/jatinsec" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a>
           <a href="https://www.linkedin.com/in/jatinsec/" target="_blank" rel="noopener noreferrer">LinkedIn &#8599;</a>
+          <a href="https://medium.com/@jatin.security" target="_blank" rel="noopener noreferrer">Medium &#8599;</a>
+          <a href="https://www.instagram.com/jatinsec/" target="_blank" rel="noopener noreferrer">Instagram &#8599;</a>
+          <a href="https://parkingnearme.online/jatin-patidar/" target="_blank" rel="noopener noreferrer">Founder Profile &#8599;</a>
           <a href="mailto:jatin.security@gmail.com">jatin.security@gmail.com</a>
         </div>
       </div>
@@ -1636,6 +1837,20 @@ ul {
 
           <!-- Left Main Column -->
           <div class="hero-main">
+            <figure class="hero-photo">
+              <picture>
+                <source type="image/webp"
+                  srcset="/assets/img/jatin-patidar-cybersecurity-researcher-480.webp 480w, /assets/img/jatin-patidar-cybersecurity-researcher-800.webp 800w"
+                  sizes="240px">
+                <img src="/assets/img/jatin-patidar-cybersecurity-researcher-800.jpg"
+                  alt="Jatin Patidar, cybersecurity researcher and penetration tester, portrait"
+                  width="800" height="800" fetchpriority="high" decoding="async">
+              </picture>
+              <figcaption class="hero-photo-caption">
+                <span class="status-dot" aria-hidden="true"></span>
+                <span>jatinsec.in</span>
+              </figcaption>
+            </figure>
             <div class="hero-meta">
               <span class="mono-label">SECURITY RESEARCH &bull; PENETRATION TESTING</span>
             </div>
@@ -1667,6 +1882,13 @@ ul {
               <a href="https://www.linkedin.com/in/jatinsec/" target="_blank" rel="noopener noreferrer"
                 class="btn btn-ghost">LinkedIn &#8599;</a>
             </div>
+
+            <ul class="hero-profiles" aria-label="Other profiles">
+              <li><a href="https://medium.com/@jatin.security" target="_blank" rel="noopener noreferrer">Medium</a></li>
+              <li><a href="https://www.instagram.com/jatinsec/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+              <li><a href="https://parkingnearme.online/jatin-patidar/" target="_blank" rel="noopener noreferrer">Founder Profile</a></li>
+              <li><a href="https://jatinsec.in/">jatinsec.in</a></li>
+            </ul>
           </div>
 
           <!-- Right Sidebar -->
@@ -1719,6 +1941,16 @@ ul {
           <div class="grid-left">
             <span class="section-tag">01 / ABOUT</span>
             <h2 class="section-heading">About Me</h2>
+            <figure class="about-photo">
+              <picture>
+                <source type="image/webp"
+                  srcset="/assets/img/jatin-patidar-about-400.webp 400w, /assets/img/jatin-patidar-about-640.webp 640w, /assets/img/jatin-patidar-about-820.webp 820w"
+                  sizes="(max-width: 480px) 90vw, 320px">
+                <img src="/assets/img/jatin-patidar-about-640.jpg"
+                  alt="Jatin Patidar, independent cybersecurity researcher from India"
+                  width="640" height="800" loading="lazy" decoding="async">
+              </picture>
+            </figure>
             <div class="meta-list">
               <div class="meta-row">
                 <span class="meta-key">Based In</span>
@@ -1744,6 +1976,16 @@ ul {
                 <span class="meta-val">
                   Entry-level Penetration Testing / AppSec roles<br>
                   <span class="meta-sub">and continued bug bounty work</span>
+                </span>
+              </div>
+              <div class="meta-row">
+                <span class="meta-key">Profiles</span>
+                <span class="meta-val meta-links">
+                  <a href="https://github.com/jatinsec" target="_blank" rel="noopener noreferrer">GitHub</a>
+                  <a href="https://www.linkedin.com/in/jatinsec/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                  <a href="https://medium.com/@jatin.security" target="_blank" rel="noopener noreferrer">Medium</a>
+                  <a href="https://www.instagram.com/jatinsec/" target="_blank" rel="noopener noreferrer">Instagram</a>
+                  <a href="https://parkingnearme.online/jatin-patidar/" target="_blank" rel="noopener noreferrer">Founder Profile</a>
                 </span>
               </div>
             </div>
@@ -2113,6 +2355,23 @@ ul {
               class="platform-link">CVE Research &#8599;</a>
             <a href="https://github.com/jatinsec" target="_blank" rel="noopener noreferrer"
               class="platform-link">GitHub Profile &#8599;</a>
+          </div>
+        </div>
+
+        <!-- Write-ups -->
+        <div class="platform-bar bar-spaced" id="writeups">
+          <div class="platform-text">
+            <span class="platform-label">WRITE-UPS &amp; PUBLICATIONS</span>
+            <p class="platform-summary">
+              Technical write-ups and research notes are published only after a fix is in place and disclosure is
+              permitted by the programme. Private reports, program details and customer data are never published.
+            </p>
+          </div>
+          <div class="platform-links">
+            <a href="https://medium.com/@jatin.security" target="_blank" rel="noopener noreferrer"
+              class="platform-link">Medium Write-ups &#8599;</a>
+            <a href="https://github.com/jatinsec" target="_blank" rel="noopener noreferrer"
+              class="platform-link">Research on GitHub &#8599;</a>
           </div>
         </div>
 
@@ -2653,6 +2912,12 @@ ul {
                 rel="noopener noreferrer" class="btn btn-ghost">LinkedIn &#8599;</a>
               <a href="https://github.com/jatinsec" target="_blank"
                 rel="noopener noreferrer" class="btn btn-ghost">GitHub &#8599;</a>
+              <a href="https://medium.com/@jatin.security" target="_blank"
+                rel="noopener noreferrer" class="btn btn-ghost">Medium &#8599;</a>
+              <a href="https://www.instagram.com/jatinsec/" target="_blank"
+                rel="noopener noreferrer" class="btn btn-ghost">Instagram &#8599;</a>
+              <a href="https://parkingnearme.online/jatin-patidar/" target="_blank"
+                rel="noopener noreferrer" class="btn btn-ghost">Founder Profile &#8599;</a>
             </div>
           </div>
         </div>
@@ -2674,6 +2939,12 @@ ul {
         <a href="https://github.com/jatinsec" target="_blank" rel="noopener noreferrer">GitHub</a>
         <span class="footer-sep">&bull;</span>
         <a href="https://www.linkedin.com/in/jatinsec/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <span class="footer-sep">&bull;</span>
+        <a href="https://medium.com/@jatin.security" target="_blank" rel="noopener noreferrer">Medium</a>
+        <span class="footer-sep">&bull;</span>
+        <a href="https://www.instagram.com/jatinsec/" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <span class="footer-sep">&bull;</span>
+        <a href="https://parkingnearme.online/jatin-patidar/" target="_blank" rel="noopener noreferrer">Founder Profile</a>
         <span class="footer-sep">&bull;</span>
         <a href="mailto:jatin.security@gmail.com">Email</a>
       </div>

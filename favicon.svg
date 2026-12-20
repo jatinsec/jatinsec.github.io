@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="shieldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00ff9d" />
+      <stop offset="100%" stop-color="#00b4d8" />
+    </linearGradient>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0f16" />
+      <stop offset="100%" stop-color="#05080c" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Outer Shield Border -->
+  <path d="M32 4 L56 14 C56 38 46 54 32 60 C18 54 8 38 8 14 Z" 
+        fill="url(#bgGrad)" 
+        stroke="url(#shieldGrad)" 
+        stroke-width="3"/>
+        
+  <!-- Inner Shield Detail -->
+  <path d="M32 10 L50 18 C50 36 42 49 32 54 C22 49 14 36 14 18 Z" 
+        fill="none" 
+        stroke="#1a2e3b" 
+        stroke-width="1.5" 
+        stroke-dasharray="3 2" />
+
+  <!-- Terminal Prompt Symbol: >_ -->
+  <path d="M22 24 L29 31 L22 38" 
+        fill="none" 
+        stroke="#00ff9d" 
+        stroke-width="3.5" 
+        stroke-linecap="round" 
+        stroke-linejoin="round"/>
+        
+  <line x1="33" y1="38" x2="42" y2="38" 
+        stroke="#00b4d8" 
+        stroke-width="3.5" 
+        stroke-linecap="round"/>
+</svg>
